@@ -1,0 +1,8 @@
+{
+  "name": "Simulador da Copa do Mundo",
+  "description": "Um simulador interativo da Copa do Mundo com escalações atualizadas, tabela de torneio dinâmica, simulações realistas e histórico de confrontos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

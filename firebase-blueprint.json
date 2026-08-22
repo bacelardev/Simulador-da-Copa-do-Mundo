@@ -1,0 +1,36 @@
+{
+  "entities": {
+    "saved_tournaments": {
+      "title": "Saved Tournaments",
+      "description": "User tournament progress and brackets state",
+      "properties": {
+        "title": { "type": "string", "description": "Title or description of the saved tournament" },
+        "createdAt": { "type": "string", "description": "ISO timestamp when created" },
+        "updatedAt": { "type": "string", "description": "ISO timestamp when updated" },
+        "currentPhase": { "type": "string", "description": "Current phase (e.g. groups, r32, oitavas, etc.)" },
+        "state": { "type": "object", "description": "Full TournamentState serialized object" }
+      }
+    },
+    "match_histories": {
+      "title": "Match Histories",
+      "description": "Saved match results and match summaries",
+      "properties": {
+        "homeTeam": { "type": "string", "description": "Home team code or name" },
+        "awayTeam": { "type": "string", "description": "Away team code or name" },
+        "homeScore": { "type": "number", "description": "Home goals" },
+        "awayScore": { "type": "number", "description": "Away goals" },
+        "phase": { "type": "string", "description": "Tournament phase" },
+        "createdAt": { "type": "string", "description": "ISO timestamp" }
+      }
+    },
+    "team_configs": {
+      "title": "Team Configurations",
+      "description": "Customized team lineups and tactical settings",
+      "properties": {
+        "teamCode": { "type": "string", "description": "3-letter team code" },
+        "tacticalFormation": { "type": "string", "description": "Tactical formation string" },
+        "updatedAt": { "type": "string", "description": "ISO timestamp" }
+      }
+    }
+  }
+}
