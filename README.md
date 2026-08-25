@@ -69,4 +69,4 @@ Aplicação web completa e interativa para simulação da Copa do Mundo FIFA 202
 
 ---
 
-*Mundial Simulador © 2026 — Desenvolvido com foco em alta performance, segurança e experiência imersiva.*
+*Mundial Simulador © 2026 — Desenvolvido por Guilherme Bacelar*
